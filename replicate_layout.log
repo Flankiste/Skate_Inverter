@@ -1,0 +1,413 @@
+11-29 21:39:42 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 392:Plugin executed on: 'win32'
+11-29 21:39:42 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 393:Plugin executed with python version: '3.11.5 (main, Dec 24 2024, 05:27:06) [MSC v.1942 64 bit (AMD64)]'
+11-29 21:39:42 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 394:KiCad build version: 8.0.8
+11-29 21:39:42 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 395:Plugin version: 3.0.3
+11-29 21:39:42 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 396:Frame repr: <wx._core.Frame object at 0x000001AF48233250>
+11-29 21:39:42 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 420:Preparing replicator with C38 as a reference
+11-29 21:39:42 com_github_MitjaNemec_ReplicateLayout.replicate_layout 117:getting a list of all footprints on board
+11-29 21:39:42 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 468:source anchor footprint is 'C38'
+Located on: ['PHASE_1']
+With filenames: ['Phase_A.kicad_sch']
+With sheet_id:['PHASE_1']
+11-29 21:39:42 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 475:Corresponding footprints are 
+[('C29', ['PHASE_3']), ('C20', ['PHASE_2']), ('C38', ['PHASE_1'])]
+11-29 21:39:42 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 487:Showing dialog
+11-29 21:39:42 com_github_MitjaNemec_ReplicateLayout.replicate_layout 472:constructing a list of sheets suitable for replication on level:'PHASE_1', file:'Phase_A.kicad_sch'
+11-29 21:39:42 com_github_MitjaNemec_ReplicateLayout.replicate_layout 509:suitable sheets are:[['PHASE_2'], ['PHASE_3']]
+11-29 21:39:42 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1507:Level selected: ['PHASE_1']
+11-29 21:39:42 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1331:Filtering list of tracks
+11-29 21:39:42 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 493:Toolbar position: wx.Point(1876, -993)
+11-29 21:39:42 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 498:Dialog position: wx.Point(1437, -993)
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 472:constructing a list of sheets suitable for replication on level:'PHASE_1', file:'Phase_A.kicad_sch'
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 509:suitable sheets are:[['PHASE_2'], ['PHASE_3']]
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 240:Replicating layout
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 288:Starting replication of sheets: [['PHASE_2'], ['PHASE_3']]
+on level: ['PHASE_1']
+with tracks=True, zone=True, text=True, text=True, intersecting=False, remove=False, locked footprints=False, group_only=False
+11-29 21:40:09 root 332:updating GUI message: 'Preparing for replication'
+11-29 21:40:09 root 337:updating GUI with: 0
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 358:Getting the list of source footprints
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 368:Getting the list of all the remaining footprints
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 375:Getting source tracks
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1331:Filtering list of tracks
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 379:Getting source zones
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 383:Getting source text items
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 387:Getting source drawing items
+11-29 21:40:09 root 332:updating GUI message: 'Replicating footprints'
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 861:Replicating footprints
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 868:Replicating footprints on sheet ['PHASE_2']
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:937aba71-afd5-4eee-90ab-2fdd809b4a0b
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:69b8b419-f5f4-4183-9ce9-9a5cfa4d5a30
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:a7d56063-0e9f-434c-8dc6-39af9ccaed1e
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:952885f5-a576-4785-97d6-679bfba50a71
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:5775f437-8886-4dfc-af8b-ea167d21cb40
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:49d320e8-654e-4bb6-ae6b-61f30caf1dc3
+11-29 21:40:09 root 337:updating GUI with: 3
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:6965f9c4-ad28-4987-9119-5d419b63fa41
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:61ec91a0-552c-49ea-9cab-821264975b2f
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:771f44a0-bbfd-4849-8f2b-0dd83ceeb378
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:ec69eaba-5759-4f80-8f8c-d85ee7a71cf3
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:f33ca72c-49f1-480d-b67c-9389e2beeb9c
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:d080b316-c74a-4755-adbe-db5b02e3c51c
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:ca351563-3d1c-427a-8639-f77eb5888798
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:c342fb86-e68a-4f8b-a413-a153778795d7
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:b2613dc2-1d5f-4047-bc59-e8244292b4dd
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:e85ada55-87cb-4056-8916-1e7e0651fdb2
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:0ecf5397-bcc7-4021-b0ac-6218fd06a3d5
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:4645bbb7-b2ad-4077-871d-8ef578c875b8
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:5f6a6789-cecc-498a-b0f8-f08b1c3681e5
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:680b4aba-009c-4f65-ad24-97f6a0d09b07
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:a9bd61fc-66d7-44d3-a473-eab5780b4b94
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:e30c350e-0add-473f-a317-813056a834d8
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:69b1ba29-0c20-41a0-80ed-e2bc8ec9d6f6
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:98e7e664-66a8-416f-8d7b-ad73e102c759
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:c3698ed0-90e8-4e4f-b718-1473b6a03a61
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:bbf1ae8c-5836-4d5b-a9bc-75cb7823eefe
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:a456da43-ec9c-4900-88d9-489c6458e14e
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:9f1043c4-9b0f-4be1-93fe-3f0875f41329
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:9a2ff9c6-1903-409a-8127-27f198fd1604
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:480a213c-67b1-4401-b49b-9b91d9ad1f05
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:cbb58191-4380-4d86-9e96-6b2293376083
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:66ac7ae5-7d68-4924-8209-47f7b3c5a987
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:4bb1b74c-3bbb-4560-96ec-f43d10d5c778
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:6b193cfd-33bf-41a6-94c5-c5250cfe4b62
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:26f74a3b-8e83-4508-a497-b7b52b907311
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:94925d47-daab-45ed-8ce1-710a63fa7e9b
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:509f47f7-f256-4afe-8636-0dfa0be50a21
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:06569ebb-c055-411c-a262-648c67e89836
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:0f46ea0a-bec4-4783-83c2-4ba07af2cb50
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:6d9e6233-8f34-4272-be79-420260752e98
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:1e3d2d47-7a67-4cc4-92a0-946801f8e688
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:f7687308-0b24-4187-927a-6b8711e38a5a
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:54e856aa-0d4c-46b3-8651-fc53fc708c95
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:81b47a44-66d4-4672-bef4-2089cffad18d
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:51bf8a91-4d7d-4662-8173-db2349fe3bb3
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:4ce1e682-ae8e-4c8d-a7db-32151bb2677f
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:192601df-32f9-4456-8ee8-a0ef993cb36e
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:ff6817c5-1b2f-4b35-9093-f49fa5f387d1
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:b3764919-bc69-4ff5-9ed5-83e0d84937b4
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:1cb03a00-7556-439c-bdd0-cda93bba6da0
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:435c5eca-aa76-4a25-8c99-ee76e981844b
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:53bf4da0-386b-4d7b-8ca8-01a028ec011d
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:46e63d08-7f50-4f40-92c9-5b2dae6065d5
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:1b01de47-ab42-427b-b577-b7c41e2f9f50
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:2a54c71e-fe3e-4684-a305-89eb34aaa1e5
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:0866b8cb-e9bd-4eb5-af65-0db8a9f9d4a6
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:88626454-000f-45bf-a80c-1ac03a6ac105
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:66b463ec-b68c-40b6-9c6e-b8fc92b7c6f3
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:b7280e48-fb3f-4210-9bda-d5af7ad275df
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:8667aa29-b521-4e53-8bda-b73a948c99ca
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:5f2b645c-5511-447f-8e12-4f8a59bb9179
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:accc7b89-6b9e-4f6b-b7c8-6d4bf64643b6
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:6400fa7b-98fa-4abe-a795-c4e7c6a3ce7c
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:83c269d2-bf86-4fb2-bcec-d283d433e976
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:9e1c9579-1862-4c59-acca-c33f144c6746
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:cf35a574-cd96-4521-b799-8d89ea21e1f5
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:7a2aec80-8e14-4074-890c-6511d5364aea
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:86cdc977-288b-40d2-b140-f92f5968bd02
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:fe7a0d70-932b-4871-b893-822a0a78390b
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:6b91ed17-825d-4b0c-afd1-0014ebbf4044
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:69835334-c69c-45ef-9ac0-e8bb266bb7da
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:fa2f4f66-80d0-4230-a2f3-855fe37a0135
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:927ad015-ee20-449d-afa2-616cd6ea18a2
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:5859d344-9657-4829-acd0-66ef319a954e
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:5b35b068-81e3-4753-9679-2fb36586ba9c
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:579e5b4e-7c5a-4a88-a193-509283a8c8a5
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:925aaaf1-d35a-4fd8-b01b-61db3edee4e8
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:5e845cdf-a1ea-4aad-a924-de61547ddbe7
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:c5a347a4-82b1-46cd-ae64-c1b7d3bc5b4e
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:fa6b88a2-dd43-4138-a9a3-8c4daddb0f95
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:053bb652-e4e6-4aba-9fbd-4b497a07bbbd
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:8526c0fc-7609-4dc0-96ee-e0a7ef12a519
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:31e79d10-1340-4972-bfc1-a39dcb75e200
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:8c18a58f-f6b3-4c05-969c-c29eeeb45e44
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:7a0888a3-a6f5-4891-8a0a-5897882bf9cc
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:297e2d52-c484-492d-8895-b0102224cc75
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:bfe24128-1e82-4f20-9ba1-6b1b87bd5937
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:c2e233e7-1fe0-47fd-95e0-da47fc1496a4
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:7902a66a-b3ab-42f5-a0f1-cbab0eb59234
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:b6cd25d7-c690-46fb-8b05-204f00494ed5
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:4906c466-b4a2-45b6-abb6-f0ba8c342c7e
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:58401b3e-feb0-4d22-9c01-8134f8f79700
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:a3d2c045-78ef-4089-bb52-5e2700de50d8
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:adb039d9-4ae0-4e2e-a011-bace2b9769b0
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:7e94a6b1-5e0e-4586-bbde-0554287eebe5
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:bda3bbea-85c4-4233-a8b4-d50eaaa9cc16
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:35203a92-91cd-4540-9d7e-ea779ce4cd4f
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:bf89a2bf-1fe9-44a7-9d41-73f920ddfaac
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:c9152f70-5228-426f-bce4-af3448823ed5
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:b1cfc017-49e2-4351-aada-1ffafa49da7f
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:79a037cc-7d5c-4156-88f1-c167e5bb10ad
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:38c05ced-e924-4900-89d2-710aa2d4e75e
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:f74d6aaf-1635-435f-9278-e1597174ab5b
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:638feae2-8a0d-4cdd-9229-ad519689522e
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:51c79c73-57b0-4fcc-968f-5c5ee76e2da7
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:4785fe7c-109c-419a-ba97-f5ed169311bd
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:3ece9d3e-311c-4e7c-9fba-cef66eb201bf
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:9f0980bb-23fb-495d-8cf5-b2e6e2030557
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:da068e60-a2d7-49cc-bac5-1aba6880ade3
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:2c5bcc77-79bb-42ca-b87e-1c577d6e6868
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:634ef82b-9175-4af5-9159-ffb7a962ecfe
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:eb52ef26-ca7e-4242-b044-0fa1c278531e
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:5ee2094c-6f0d-46bd-a43d-bca1c0cb53f7
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:f635ed28-edfa-4971-988d-3db4bfed4e91
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:97014fdb-79a7-4241-88d2-3b42f196d312
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:134dc31f-87fa-4e86-99cf-237f61f3c786
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:50db9a63-be7a-42ab-bab6-a16e916cedf3
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:59773b23-bede-4658-b532-2c4f6b395f7c
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:b1324875-72b6-46b8-aca7-c6f3d5546d21
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:26492ce7-3763-46ad-8d19-3816bfcf189d
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:e3db4a8e-e1a6-46d0-9792-7184c86b7f6a
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:f6251a03-ee4a-4122-a173-4c9b0c0932b1
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:edd2f37f-5541-4736-8c46-ec07b57180c5
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:c846da11-ffe9-4dd6-b3b6-ffc2ab98d52f
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:12190fa8-98d3-4fdc-ad99-b0b6eac75c86
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:443b741a-ca64-4a1d-9298-736e1350066f
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:167de7bc-a2bb-4cc6-b657-1c27e4368b3f
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:c8be3fae-b90f-4e26-9ef6-533de4ca8890
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:1ee4d6d7-692e-48ac-8e3c-7b52cb481c78
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:43767e00-350f-416a-ae18-f51e0ae257fe
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:977e547e-8507-4d46-9c84-7e0d65ab7c10
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:d42eec69-74e7-4e57-9364-c9ff196b4dd5
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:3f3ef0cd-d7ea-4f54-9fb7-2ff4a1f018d1
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:822acd65-c290-45a8-aa38-9f7c510b7aba
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:2cf5b243-5085-41cd-b01a-32d97ed9dfd2
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:852a27e8-df46-4185-bfec-a4088e109b3c
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:9ba38927-8768-472c-bd10-a03c92daa0f9
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:6d2c01bb-cda2-4352-af23-47ab466d4238
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:1fa37051-6df5-4a36-a575-013b1d67851f
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:5ac4d832-5481-452b-9b40-455eca441a88
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:eab4edf7-1f81-4383-9e04-740e274ea60b
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:d3517656-ea38-4add-992c-ea2e5c38f00e
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:65050cfc-4b0f-4a8b-8756-588db49f4875
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:c5087b33-b3a4-49a3-81b7-988ffac5e4e0
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:7fdf3a8c-870a-496d-82a2-7a7557fde542
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:07ccb1bb-0bf3-4797-8726-8ba627555732
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:951327ff-3418-4cb6-8f19-e765c43fe280
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:8c9644ed-818c-4ad6-a376-0bbb48df6587
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:d289301c-d2e6-4235-929a-eb47e29c6219
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:fa246391-5309-4ba2-9392-30dd08607ea6
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:ec11e061-9d06-432d-bab5-ebaf8b777c7a
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:14f0635f-de05-4bae-aba5-2d9245e7698a
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:77348f3f-d7e6-4273-883f-782c691baffe
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:58322792-947b-4fec-8e34-25a637964a86
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:cb17b3c6-cbdb-4e8d-8fc8-d4910810a8f9
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:54591484-b7a6-4036-8f81-6583799ecf72
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:7852b019-1d30-401e-9f8e-fc9a52446288
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:26d224b7-9cfe-40aa-afb2-bb9cb666e586
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:51fa39d7-9ea4-44c8-8d55-61ccbb1d63d4
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:f81cfdaf-ae5e-40d7-8d9d-a50dda2d1ce3
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:4df4f852-cbda-452c-bd97-c3c04ab5e52b
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:6279d82d-cde2-4dbe-b78d-a70bdae24b97
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:6727f803-e963-497a-8ea8-440af7a29ff9
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:80c123c6-4938-4e21-bca1-eff4a97bc542
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:21adc18c-b179-4e2b-9180-659bedf23ea8
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:e5f70155-c635-4141-8f95-c224b698dfba
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:93d9ea3a-ddd5-48a3-812e-a6ae83749a8d
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:23384df4-3bdd-43e1-aaf2-ba24a6aba463
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:7f82742f-49a8-46cf-a90f-6e22bf3a852e
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:931336db-4fd5-416a-9c12-034994908b93
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:9659aea5-221f-4d57-9534-78d74ce322ac
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:47a5d5b3-e17f-4cb4-bb30-4ee524df81a3
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:37c6432b-63dd-4d7a-8340-b51e549cd417
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:fb37c0a8-7bec-4ee7-869e-6bf9c5e033e2
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 868:Replicating footprints on sheet ['PHASE_3']
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:937aba71-afd5-4eee-90ab-2fdd809b4a0b
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:cf8eb573-3577-4472-a83f-37e7df4953b4
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:a7d56063-0e9f-434c-8dc6-39af9ccaed1e
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:536fe848-2b45-440e-8bc3-f68bfba1fe83
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:5775f437-8886-4dfc-af8b-ea167d21cb40
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:14056487-7d16-4096-a246-18e6d5ca0eb8
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:6965f9c4-ad28-4987-9119-5d419b63fa41
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:33503e35-5e23-4071-b788-dfb442090668
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:771f44a0-bbfd-4849-8f2b-0dd83ceeb378
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:078ab3ea-b7ab-4a29-bbfd-e3ab1b43071c
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:f33ca72c-49f1-480d-b67c-9389e2beeb9c
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:41c80cb9-8059-4562-9f67-b306ad4c636b
+11-29 21:40:09 root 337:updating GUI with: 55
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:ca351563-3d1c-427a-8639-f77eb5888798
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:976ad048-3e29-469d-b9eb-fea028887e59
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:b2613dc2-1d5f-4047-bc59-e8244292b4dd
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:d4e097ef-d1fc-4b00-874d-a626c292f805
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:0ecf5397-bcc7-4021-b0ac-6218fd06a3d5
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:98c618c9-3f54-4115-9b2f-04731c0cad6f
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:5f6a6789-cecc-498a-b0f8-f08b1c3681e5
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:d85512d6-6400-4e6e-8012-c65724d3c123
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:a9bd61fc-66d7-44d3-a473-eab5780b4b94
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:bd185d60-e5f8-4123-b9f1-891da9e318d4
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:69b1ba29-0c20-41a0-80ed-e2bc8ec9d6f6
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:2bba97cd-af5a-4478-9893-f1088c0dbc89
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:c3698ed0-90e8-4e4f-b718-1473b6a03a61
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:6625857a-9d29-430f-b64d-c8d0f6f5b954
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:a456da43-ec9c-4900-88d9-489c6458e14e
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:077f93ab-c4a1-4e1d-898f-6547aca42b43
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:9a2ff9c6-1903-409a-8127-27f198fd1604
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:28ff9dd5-683b-4a22-a080-0496003eb9f9
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:cbb58191-4380-4d86-9e96-6b2293376083
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:f655ba2d-549f-410e-95f8-c538b1c9b041
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:4bb1b74c-3bbb-4560-96ec-f43d10d5c778
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:63c6110f-3ca3-49cf-9d12-0fc2e9449599
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:26f74a3b-8e83-4508-a497-b7b52b907311
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:cc7bd19e-ef8f-4515-bcc1-5b3c46e95392
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:509f47f7-f256-4afe-8636-0dfa0be50a21
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:1cb2f4ba-7a5f-4a7d-adbc-d728cd3b17d0
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:0f46ea0a-bec4-4783-83c2-4ba07af2cb50
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:7b697fa9-486d-4f3a-81d9-73f57511fe04
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:1e3d2d47-7a67-4cc4-92a0-946801f8e688
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:0446ca00-1a6a-4162-9e61-3f6c67e33ec1
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:54e856aa-0d4c-46b3-8651-fc53fc708c95
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:14217b95-bd20-41b7-8623-50b3320d4c92
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:51bf8a91-4d7d-4662-8173-db2349fe3bb3
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:0f2bccc8-5410-4d23-9171-6a0ac5099de9
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:192601df-32f9-4456-8ee8-a0ef993cb36e
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:abfcf40a-ec05-4d53-b310-06911f09cfd8
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:b3764919-bc69-4ff5-9ed5-83e0d84937b4
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:c02cdad7-5c58-4197-ad39-66f9f9fa6aec
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:435c5eca-aa76-4a25-8c99-ee76e981844b
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:9d5fd6f9-b699-43ed-ad32-ef4f4959f04d
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:46e63d08-7f50-4f40-92c9-5b2dae6065d5
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:445a4fc0-9829-4f81-a604-cca95deaa5f7
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:2a54c71e-fe3e-4684-a305-89eb34aaa1e5
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:e0155afb-f848-4e66-8500-622e56500383
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:88626454-000f-45bf-a80c-1ac03a6ac105
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:bdf0fba3-1207-4d14-b3ad-721af1414773
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:b7280e48-fb3f-4210-9bda-d5af7ad275df
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:aa257a8c-fb69-47f8-987f-17c5b26bcc30
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:5f2b645c-5511-447f-8e12-4f8a59bb9179
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:c46fa5e1-da07-4eaf-9637-ba54cce0fe0e
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:6400fa7b-98fa-4abe-a795-c4e7c6a3ce7c
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:5412c22a-19ae-42d3-a46c-8aaa2265f06c
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:9e1c9579-1862-4c59-acca-c33f144c6746
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:a5c38d4a-2c6a-4a62-b5cf-b95706f114ed
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:7a2aec80-8e14-4074-890c-6511d5364aea
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:91a51a5d-743b-46fe-9a30-40dc0d8438da
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:fe7a0d70-932b-4871-b893-822a0a78390b
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:ecc68d0a-578f-4587-9167-d3b68c572f09
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:69835334-c69c-45ef-9ac0-e8bb266bb7da
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:706ee072-4c2a-4807-a793-34c271f8c8bd
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:927ad015-ee20-449d-afa2-616cd6ea18a2
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:48acd86b-7eff-4d04-a251-f9031ddb0097
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:5b35b068-81e3-4753-9679-2fb36586ba9c
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:b048aaf4-c304-42ca-81c6-3b54e57ea8a1
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:925aaaf1-d35a-4fd8-b01b-61db3edee4e8
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:5452eb1e-72f5-4338-a2fd-3ea1dff883a8
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:c5a347a4-82b1-46cd-ae64-c1b7d3bc5b4e
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:7916f640-6531-4da7-ab4f-efa0378e639c
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:053bb652-e4e6-4aba-9fbd-4b497a07bbbd
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:0fadd603-bbf3-4580-93d4-0e62e8755923
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:31e79d10-1340-4972-bfc1-a39dcb75e200
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:7dfcb131-55b1-45fc-9d16-921487789d0b
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:7a0888a3-a6f5-4891-8a0a-5897882bf9cc
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:235290e8-0af9-4eb6-a5c1-4bfd865a614b
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:bfe24128-1e82-4f20-9ba1-6b1b87bd5937
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:2841cb57-074e-48a5-8b5e-16b36d903f8a
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:7902a66a-b3ab-42f5-a0f1-cbab0eb59234
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:2e33125b-071c-478c-b6df-04837abba0cb
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:4906c466-b4a2-45b6-abb6-f0ba8c342c7e
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:88b5c338-1045-4891-a5e8-2210a38194bb
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:a3d2c045-78ef-4089-bb52-5e2700de50d8
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:fece3d79-9f0d-4440-8a66-3aa9a2aa5e07
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:7e94a6b1-5e0e-4586-bbde-0554287eebe5
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:b8c192c8-b5e6-4f15-9da0-1e5b4ca1404d
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:35203a92-91cd-4540-9d7e-ea779ce4cd4f
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:8c015ba7-15b6-4915-a233-ed6ebe90d038
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:c9152f70-5228-426f-bce4-af3448823ed5
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:2bf2a5d5-c81f-4a40-9b56-7d3ca8e40822
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:79a037cc-7d5c-4156-88f1-c167e5bb10ad
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:76d2667f-b2be-46e0-aa7a-e7f8b691106d
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:f74d6aaf-1635-435f-9278-e1597174ab5b
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:24b61a62-3359-4f18-8ea0-b074294b6f91
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:51c79c73-57b0-4fcc-968f-5c5ee76e2da7
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:defe9299-de15-49f0-9529-f8644f05ef11
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:3ece9d3e-311c-4e7c-9fba-cef66eb201bf
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:16fb1db3-3097-461f-beb0-36320697651a
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:da068e60-a2d7-49cc-bac5-1aba6880ade3
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:316f5d84-e25d-48e6-bd17-ae64c805435e
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:634ef82b-9175-4af5-9159-ffb7a962ecfe
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:2b4df2e9-9992-471f-9bba-8c52792ee2c7
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:5ee2094c-6f0d-46bd-a43d-bca1c0cb53f7
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:ce729b35-9834-4aa8-a479-c4e77e11cd27
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:97014fdb-79a7-4241-88d2-3b42f196d312
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:81e0da73-37c2-4a7a-b59b-860f93fa83e5
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:50db9a63-be7a-42ab-bab6-a16e916cedf3
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:16607d94-1afc-4ae2-8f9c-e1f28bd18db1
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:b1324875-72b6-46b8-aca7-c6f3d5546d21
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:9fce084a-fb03-4ac7-ab99-f4d7b8887499
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:e3db4a8e-e1a6-46d0-9792-7184c86b7f6a
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:14fed01f-15ac-44d5-ac02-3d96b81f7428
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:edd2f37f-5541-4736-8c46-ec07b57180c5
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:55310afd-ff25-4f04-92d5-ed9c57ea09d9
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:12190fa8-98d3-4fdc-ad99-b0b6eac75c86
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:8637c423-432d-41e2-970b-9411338ab0cb
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:167de7bc-a2bb-4cc6-b657-1c27e4368b3f
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:5edeecda-d8c6-424b-a8fd-e8061d080c13
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:1ee4d6d7-692e-48ac-8e3c-7b52cb481c78
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:0c2c8a2a-5b12-46c6-a31a-5de45ac7d82d
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:977e547e-8507-4d46-9c84-7e0d65ab7c10
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:f46a0903-d805-436a-b21a-069ef9abed2a
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:3f3ef0cd-d7ea-4f54-9fb7-2ff4a1f018d1
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:71ef8d2c-e430-478b-9ead-c500699b16e0
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:2cf5b243-5085-41cd-b01a-32d97ed9dfd2
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:44c53ca8-f0fd-40d3-9f80-f2f0200ae29e
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:9ba38927-8768-472c-bd10-a03c92daa0f9
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:e0f91192-8ea1-46a2-8291-92ed409abd1a
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:1fa37051-6df5-4a36-a575-013b1d67851f
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:ed737f1a-b51c-4a7d-918a-c4db121b63ac
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:eab4edf7-1f81-4383-9e04-740e274ea60b
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:24934d63-754b-4087-9ab0-a4e1a0e34a19
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:65050cfc-4b0f-4a8b-8756-588db49f4875
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:a663c1dc-2050-4df3-849b-1cbb5da53a1f
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:7fdf3a8c-870a-496d-82a2-7a7557fde542
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:956fc689-560d-45a8-8c58-c0fe60d6b6e8
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:951327ff-3418-4cb6-8f19-e765c43fe280
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:de844698-6885-480d-917b-dd665e7d4939
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:d289301c-d2e6-4235-929a-eb47e29c6219
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:7df45d36-4ea0-4d24-ad38-e45c58ed4125
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:ec11e061-9d06-432d-bab5-ebaf8b777c7a
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:9c68360e-42f5-4f21-9e88-ced8e32e64a1
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:77348f3f-d7e6-4273-883f-782c691baffe
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:f57dbcde-4b1e-4f20-8582-6b63c41038f0
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:cb17b3c6-cbdb-4e8d-8fc8-d4910810a8f9
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:43f04d32-9fd5-4793-8df8-420db9199fe6
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:7852b019-1d30-401e-9f8e-fc9a52446288
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:ae7d15fa-6562-4640-9f24-0f38cdab31b9
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:51fa39d7-9ea4-44c8-8d55-61ccbb1d63d4
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:c289da58-3df3-4b3f-a295-172e6e00d097
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:4df4f852-cbda-452c-bd97-c3c04ab5e52b
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:02a15691-36f8-49ab-ac39-f0546e34e2aa
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:6727f803-e963-497a-8ea8-440af7a29ff9
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:4c324010-7851-4cfa-9114-b03f7cfac8a0
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:21adc18c-b179-4e2b-9180-659bedf23ea8
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:5c8f9dc7-3777-4da6-8915-7f3ceb49d962
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:93d9ea3a-ddd5-48a3-812e-a6ae83749a8d
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:53995cf1-868c-4914-b278-f81d71a163f9
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:7f82742f-49a8-46cf-a90f-6e22bf3a852e
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:3452e42b-8864-4948-bc0d-eb948cdf97a4
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:9659aea5-221f-4d57-9534-78d74ce322ac
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:20b62fd4-3583-4907-8b8c-000e288f0eb5
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:37c6432b-63dd-4d7a-8340-b51e549cd417
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:837e2364-e65d-4671-9b3b-ba3bd0d41041
+11-29 21:40:09 root 332:updating GUI message: 'Replicating tracks'
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1009:Replicating tracks
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1015:Replicating tracks on sheet ['PHASE_2']
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 792:Net pairs for sheet ['PHASE_2'] :[('/PHASE_1/GATE_LA', '/PHASE_2/GATE_LA'), ('V_A', 'V_A'), ('I_A', 'I_A'), ('+3.3V', '+3.3V'), ('', ''), ('/PHASE_1/VLO_A', '/PHASE_2/VLO_A'), ('/PHASE_1/VB_A', '/PHASE_2/VB_A'), ('/PHASE_1/SHUNTA_P', '/PHASE_2/SHUNTA_P'), ('PH_A', 'PH_A'), ('+36V', '+36V'), ('HIN_A', 'HIN_A'), ('/PHASE_1/GATE_HA', '/PHASE_2/GATE_HA'), ('+12V', '+12V'), ('+3.3 VREF', '+3.3 VREF'), ('/PHASE_1/VHO_A', '/PHASE_2/VHO_A'), ('GND', 'GND'), ('NLIN_A', 'NLIN_A')]
+11-29 21:40:09 root 337:updating GUI with: 0
+11-29 21:40:09 root 337:updating GUI with: 47
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1015:Replicating tracks on sheet ['PHASE_3']
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 792:Net pairs for sheet ['PHASE_3'] :[('V_A', 'V_A'), ('I_A', 'I_A'), ('+3.3V', '+3.3V'), ('', ''), ('+36V', '+36V'), ('PH_A', 'PH_A'), ('/PHASE_1/GATE_LA', '/PHASE_3/GATE_LA'), ('/PHASE_1/VHO_A', '/PHASE_3/VHO_A'), ('/PHASE_1/GATE_HA', '/PHASE_3/GATE_HA'), ('HIN_A', 'HIN_A'), ('+12V', '+12V'), ('/PHASE_1/VB_A', '/PHASE_3/VB_A'), ('+3.3 VREF', '+3.3 VREF'), ('GND', 'GND'), ('/PHASE_1/SHUNTA_P', '/PHASE_3/SHUNTA_P'), ('NLIN_A', 'NLIN_A'), ('/PHASE_1/VLO_A', '/PHASE_3/VLO_A')]
+11-29 21:40:09 root 337:updating GUI with: 84
+11-29 21:40:09 root 332:updating GUI message: 'Replicating zones'
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1079:Replicating zones
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1086:Replicating zones on sheet ['PHASE_2']
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 792:Net pairs for sheet ['PHASE_2'] :[('/PHASE_1/GATE_LA', '/PHASE_2/GATE_LA'), ('V_A', 'V_A'), ('I_A', 'I_A'), ('+3.3V', '+3.3V'), ('', ''), ('/PHASE_1/VLO_A', '/PHASE_2/VLO_A'), ('/PHASE_1/VB_A', '/PHASE_2/VB_A'), ('/PHASE_1/SHUNTA_P', '/PHASE_2/SHUNTA_P'), ('PH_A', 'PH_A'), ('+36V', '+36V'), ('HIN_A', 'HIN_A'), ('/PHASE_1/GATE_HA', '/PHASE_2/GATE_HA'), ('+12V', '+12V'), ('+3.3 VREF', '+3.3 VREF'), ('/PHASE_1/VHO_A', '/PHASE_2/VHO_A'), ('GND', 'GND'), ('NLIN_A', 'NLIN_A')]
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1086:Replicating zones on sheet ['PHASE_3']
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 792:Net pairs for sheet ['PHASE_3'] :[('V_A', 'V_A'), ('I_A', 'I_A'), ('+3.3V', '+3.3V'), ('', ''), ('+36V', '+36V'), ('PH_A', 'PH_A'), ('/PHASE_1/GATE_LA', '/PHASE_3/GATE_LA'), ('/PHASE_1/VHO_A', '/PHASE_3/VHO_A'), ('/PHASE_1/GATE_HA', '/PHASE_3/GATE_HA'), ('HIN_A', 'HIN_A'), ('+12V', '+12V'), ('/PHASE_1/VB_A', '/PHASE_3/VB_A'), ('+3.3 VREF', '+3.3 VREF'), ('GND', 'GND'), ('/PHASE_1/SHUNTA_P', '/PHASE_3/SHUNTA_P'), ('NLIN_A', 'NLIN_A'), ('/PHASE_1/VLO_A', '/PHASE_3/VLO_A')]
+11-29 21:40:09 root 332:updating GUI message: 'Replicating text'
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1168:Replicating text
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1175:Replicating text on sheet ['PHASE_2']
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1175:Replicating text on sheet ['PHASE_3']
+11-29 21:40:09 root 332:updating GUI message: 'Replicating drawings'
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1219:Replicating drawings
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1225:Replicating drawings on sheet ['PHASE_2']
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1225:Replicating drawings on sheet ['PHASE_3']
+11-29 21:40:09 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 256:Replication complete
